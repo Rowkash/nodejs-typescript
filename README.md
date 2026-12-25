@@ -1,6 +1,6 @@
 # Node.js TypeScript Template
 
-A Node.js project template with TypeScript, ESLint, and Prettier configured.
+A Node.js project template with TypeScript, Oxlint, and Oxfmt configured.
 
 ## Prerequisites
 
@@ -13,41 +13,40 @@ A Node.js project template with TypeScript, ESLint, and Prettier configured.
 pnpm install
 ```
 
-
 ## Running the Project
 
 ### Start Development Mode
+
 Runs TypeScript in watch mode and transpiles on file changes.
 
 ```shell script
 pnpm start:dev
 ```
 
-
 ### Start Production Mode
+
 Compiles and runs the application in production mode.
 
 ```shell script
 pnpm start:prod
 ```
 
-
 ### Build the Project
+
 Compiles TypeScript to JavaScript and applies aliases.
 
 ```shell script
 pnpm build
 ```
 
-
 ### Run Linting and Formatting
+
 Checks and fixes code style.
 
 ```shell script
 pnpm lint
-pnpm format
+pnpm fmt
 ```
-
 
 ## File Structure
 
@@ -55,10 +54,10 @@ pnpm format
 node-typescript
 ├── src
 ├── .dockerignore
-├── .prettierrc
 ├── Dockerfile
 ├── docker-compose.yml
-├── eslint.config.mjs
+├── oxlint.config.mts
+├── oxfmt.config.mts
 ├── LICENSE
 ├── package.json
 ├── pnpm-lock.yaml
@@ -67,15 +66,14 @@ node-typescript
 ├── tsconfig.json
 ```
 
-
 ## Useful Commands
 
-| Command           | Description |
-|-------------------|-------------|
+| Command           | Description                              |
+| ----------------- | ---------------------------------------- |
 | `pnpm start:dev`  | Start development server with hot reload |
-| `pnpm start:prod` | Start production server |
-| `pnpm build`      | Build project|
-| `pnpm type:check` | TypeScript type checking |
-| `pnpm clean`      | Remove dist directory |
-| `pnpm lint`       | Run ESLint |
-| `pnpm format`     | Run Prettier |
+| `pnpm start:prod` | Start production server                  |
+| `pnpm build`      | Build project                            |
+| `pnpm type:check` | TypeScript type checking                 |
+| `pnpm clean`      | Remove dist directory                    |
+| `pnpm lint`       | Run linter                               |
+| `pnpm fmt`        | Run formatter                            |

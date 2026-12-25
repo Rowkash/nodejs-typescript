@@ -12,7 +12,7 @@
     "emitDecoratorMetadata": true,
     "experimentalDecorators": true,
     "allowSyntheticDefaultImports": true,
-    "sourceMap": false, // true if need pretty trace for debug
+    "sourceMap": false,
     "outDir": "./dist",
     "rootDir": "src",
     "strict": true,
@@ -23,5 +23,6 @@
     "paths": {
       "@/*": ["./src/*"]
     }
-  }
+  },
+  "exclude": ["node_modules", "dist", "*.config.mts"]
 }

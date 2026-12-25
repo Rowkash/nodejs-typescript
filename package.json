@@ -1,7 +1,7 @@
 {
   "name": "node-typescript-template",
   "version": "1.0.0",
-  "description": "Node.js template with TypeScript, Eslint and Prettier",
+  "description": "Node.js template with TypeScript, Oxlint and Oxfmt",
   "author": "Ruslan Hamzin",
   "license": "MIT",
   "scripts": {
@@ -10,19 +10,17 @@
     "type:check": "tsc --noEmit --watch",
     "clean": "node -e \"require('fs').rmSync('dist', { recursive: true, force: true });\"",
     "build": "pnpm clean && tsc -p tsconfig.build.json && tsc-alias -p tsconfig.build.json",
-    "lint": "eslint .",
-    "format": "prettier --write \"**/*.{ts,json}\""
+    "lint": "oxlint",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check"
   },
   "devDependencies": {
-    "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.6",
-    "eslint": "^10.15.0",
-    "eslint-config-prettier": "^10.1.8",
-    "globals": "^17.14.0",
-    "prettier": "^3.10.1",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
     "tsc-alias": "^1.9.10",
+    "tsrs": "^7.1.0",
     "tsx": "^4.23.15",
-    "typescript": "^6.0.3",
-    "typescript-eslint": "^8.73.0"
+    "typescript": "^6.0.3"
   }
 }
