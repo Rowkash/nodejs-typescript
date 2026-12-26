@@ -1,11 +1,11 @@
 # Node.js TypeScript Template
 
-A Node.js project template with TypeScript, Oxlint, and Oxfmt configured.
+A minimal Node.js project template with TypeScript, Oxlint, and Oxfmt configured.
 
 ## Prerequisites
 
-- Node.js 20.14.0 or higher
-- pnpm 9.x or higher
+- Node.js v24 or higher
+- pnpm
 
 ## Getting Started
 
@@ -20,12 +20,12 @@ pnpm install
 Runs TypeScript in watch mode and transpiles on file changes.
 
 ```shell script
-pnpm start:dev
+pnpm dev
 ```
 
 ### Start Production Mode
 
-Compiles and runs the application in production mode.
+Run the application in production mode.
 
 ```shell script
 pnpm start:prod
@@ -70,7 +70,7 @@ node-typescript
 
 | Command           | Description                              |
 | ----------------- | ---------------------------------------- |
-| `pnpm start:dev`  | Start development server with hot reload |
+| `pnpm dev`        | Start development server with hot reload |
 | `pnpm start:prod` | Start production server                  |
 | `pnpm build`      | Build project                            |
 | `pnpm type:check` | TypeScript type checking                 |

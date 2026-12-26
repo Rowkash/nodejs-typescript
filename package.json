@@ -1,26 +1,30 @@
 {
   "name": "node-typescript-template",
-  "version": "1.0.0",
   "description": "Node.js template with TypeScript, Oxlint and Oxfmt",
   "author": "Ruslan Hamzin",
   "license": "MIT",
+  "type": "module",
+  "imports": {
+    "#*": "./dist/*.js"
+  },
   "scripts": {
-    "start:dev": "tsx --env-file=.env --watch ./src/main.ts",
-    "start:prod": "node dist/main.js",
-    "type:check": "tsc --noEmit --watch",
+    "dev": "node --env-file=.env --watch src/main.ts",
+    "start:prod": "node --env-file=.env dist/main.js",
+    "type:check": "tsc --noEmit",
     "clean": "node -e \"require('fs').rmSync('dist', { recursive: true, force: true });\"",
-    "build": "pnpm clean && tsc -p tsconfig.build.json && tsc-alias -p tsconfig.build.json",
+    "build": "pnpm clean && tsc -p tsconfig.build.json",
     "lint": "oxlint",
     "fmt": "oxfmt",
     "fmt:check": "oxfmt --check"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "oxfmt": "^0.84.0",
     "oxlint": "^1.99.0",
-    "tsc-alias": "^1.9.10",
     "tsrs": "^7.1.0",
-    "tsx": "^4.23.15",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
+  },
+  "engines": {
+    "node": ">=24"
   }
 }
